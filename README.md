@@ -5,7 +5,7 @@ This project presents an industry-standard, end-to-end data analytics workflow t
 
 > How can the company leverage consumer shopping data to identify trends, improve customer engagement, and optimize marketing and product strategies?
 >
-> ![Customer Behavior Dashboard]()
+> ![Customer Behavior Dashboard](Dashboard.png)
 
 ## Dataset
 
